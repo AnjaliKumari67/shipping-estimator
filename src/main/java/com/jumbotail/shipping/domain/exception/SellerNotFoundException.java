@@ -1,0 +1,7 @@
+package com.jumbotail.shipping.domain.exception;
+
+public class SellerNotFoundException extends RuntimeException {
+    public SellerNotFoundException(String message) {
+        super(message);
+    }
+}

@@ -1,0 +1,15 @@
+target/
+*.class
+*.log
+*.jar
+!wrapper/dists
+
+.idea/
+*.iml
+*.iws
+
+.DS_Store
+*.swp
+
+.env
+application-local.yml
